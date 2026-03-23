@@ -1,0 +1,394 @@
+Daily Work tracking
+
+1. CM bypass development
+2. Re: Digital SCF Retail Audit - FinAGG (Audit Clarifications - FinAGG response)
+4. Cibil data CIEPD5205N
+5. R2A cdnr data save in the separate table
+6. 104377 | Duplicate Entry (105022)
+7. GST pantogst api changes
+8. Please share DMS logs for the case 104530
+9. 104916 multiple draft form save in the database
+10. Duplicate GST entry in the fa_organisation_gst table (104718)
+11. External API call table increase speed functionality
+12. CM approval the bypass rule functionality
+13. Client Onboarding API Failure due to Space in Beneficiary Account Number | Case ID: 104750
+14. 105356 - Error at hygiene check
+15. Re: Unable to download MIS from Finagg Portal 1st Dec – 29th Dec
+16. Re: Document movement to DMS - Sample Check
+
+15-12-2025
+1. Weekly report generate
+2. NPM affected package validation in production 
+3. Daily report generate
+4. Anchor sheet and GST report top supplier and number of invoice details not matching - Changes
+
+16-12-2025
+1. NPM affected package validation in uat and preprod
+2. LEI format validation 
+3. Daily report generate
+4. Hot fix brand notes showing dummy ABCL name in the sales person column
+
+17-12-2025
+1. Daily report generate
+2. Loan tenor validation development
+3. Hotfix of LAP MIS report generate bug fix
+
+18-12-2025
+1. Daily report generate
+2. Hotfix - validate user fetching only active contact detail in the login page
+3. Hotfix - prevent paste value in average monthly brand purchase
+4. Hotfix - Consumer table not visible on frontend in the merchant analysis page
+
+19-12-2025
+1. Daily report generate
+2. LAP MIS report generate insert additional mails
+3. LEI status substatus not passing from frontend issue - fixed
+4. Merchant analyst page validation check
+
+20-12-2025
+1. Daily report generate
+2. Merchant analyst screen routing validation change
+
+22-12-2025
+1. Weekly report generate
+2. Finding issue in consumer gettin score as 0
+3. Daily report generate
+4. R2A CDNR data insert into mobile table
+
+23-12-2025
+1. Daily report generate
+2. RM Assisted Journey Issue fixed in the database
+3. Get email verification bug fixed
+4. RM name list getting issue fixed
+5. Consumer dob mandatory for sole prop pan
+6. Bank statement getting E-Mandate issue checking
+
+24-12-2025
+1. Daily report generate
+2. IHO developmennt frontend code change for foi list component
+
+26-12-2025
+1. Daily report generate
+2. IHO prod movement Frontend
+
+27-12-2025
+1. Daily report
+
+29-12-2025
+1. Daily report
+2. Weekly report
+3. IHO prod movement Frontend and backend
+
+30-12-205
+1. Daily report
+2. Production support L1 Both SCF & LAP
+
+31-12-2025
+1. Daily report
+2. Production support L2
+3. MIS report remove CAM banK data
+
+02-01-2026
+1. Siddbi flow understanding
+2. MIS report getting slow and empty
+3. IHO not visible issue check
+4. Finagg uat dist 
+5. GST discussion
+
+06-01-2026
+1. SCF monthly report generate
+2. SIDBI onboard journey uat testing with client
+3. Finagg production BRE configuration issue disscussion
+
+07-01-2026
+1. Finagg production BRE configuration issue
+2. SIDBI BRE API discussion
+3. Finagg - BRE as a service(Mail)
+4. Finagg thank you screen design and api integration
+
+08-01-2026
+1. BRE rule configuration in UAT same as production
+2. Karza API calculation discussion (R1, R2)
+
+09-01-2026
+1. BRE rule testing in finagg uat (Onboard)
+2. OPL API tesing via postman
+
+12-01-2026
+1. FINAGG onboard - 114823
+
+13-01-2026
+1. SIDBI onboard - 100037
+
+14-01-2026
+1. SIDBI onboard - 100048
+
+20-01-2026
+1. SIDBI database tables create for GST
+2. SIDBI Onboard - 100048 (Loan offer)
+
+21-01-2026
+1. SIDBI OPL API analyst
+
+22-01-2026
+1. SIDBI OPL API analyst and websocket testing
+
+23-01-2026
+1. SIDBI OPL API discussion (Meeting cancel)
+2. ABCL GST KARZA API move to preprod
+
+24-01-2026
+1. LMS database master table setup
+
+27-01-2026 
+1. LMS SIDBI code setup
+
+28-01-2026
+1. LMS setup copy from QCF
+2. Finagg sync to SIDBI setup and feign client setup
+
+29-01-2026
+1. LMS database setup in the code level
+2. SIDBI LMS logo changes
+
+30-01-2026
+1. SIDBI LMS Database trigger setup
+2. SIDBI LMS endpoints changes in the code level
+3. Feignclient change in Finagg code for SIDBI LMS integration
+
+31-01-2026
+1. Sync to sidbi unit test
+2. VideoPD flow check
+
+02-02-2026
+1. VideoPD skip for SIDBI LMS Flow
+2. Preapproval Limit bug fixied (program id)
+3. GCP Bucket new connection implemented
+
+03-02-2026
+1. ROI flow check
+2. Query raised issue fixed
+3. Role Create for CEO, B team
+
+04-02-2026
+1. Available limit bug fixed (database function issue) 
+2. Program limit option not showing issue fixed  (Master table data missing)
+3. Server path for savedfiles issue fixed (Need to create new server path for sidbi)
+4. LAN issue fixed (Required table not created)
+
+05-02-2026
+1. Document download issue fixed
+2. OPL API testing in the portal
+
+06-02-2026
+1. SIDBI ITC production recovery
+
+09-02-2026
+1. SIDBI ITC production recovery
+
+10-02-2026
+1. SIDBI ITC production recovery
+
+11-02-2026
+1. Mail shared with nilay for callback url change
+2. Mail subject --> Re: [External Email] Urgent Support Required – Callback Not Received (Possible IP Whitelisting Issue)
+4. Merchant API DOB passsing 
+5. Created by not inserted into the loan master table 
+6. GST new implementation frontend changes - Done
+
+12-02-2026
+1. ORIENT Meeting
+2. UAT Callback Issue – Fixed. The issue was identified as a firewall restriction from SIDBI and has now been resolved.
+3. Loan Request – Response is failing. - Fixed
+4. Encryption Key Mismatch in UAT – Fixed (OPL was using an old encryption key; this has now been corrected)
+5. WebSocket Issue (UAT) – Fixed.
+6. Shared Document API Flow – Analysis completed (The API is triggering successfully)
+7. Shared Document API URL Mismatch (UAT) – Fixed (The correct URL has been updated)
+8. GST New Implementation – Backend Changes – Completed.
+9. GST New Implementation – Testing – Aligned with Singaram.
+10. Shared Document API Response – Currently receiving 500 error. Under investigation.
+11. Get bureau credential from sidbi - Getting error while testing - Vallarasu
+
+13-02-2026
+1. SharedDocument response received
+2. GenerateOffer - incomplete encData received
+3. Incomplete ITR details issue
+4. Onboard Finagg case
+5. Waiting for Finagg ITR
+6. GST, ITR, Bureau data mapped with Fresh case - 100052
+7. Getting error while calling loanCreateRequest API (Insufficient Bureau details. (CLARQ1015))
+
+16-02-2026
+1. CreateLoanRequest API – Issue has been fixed for FINAGG credentials.
+2. Generate Offer – Error resolved (datatype issue).
+3. SetOfferRequest API – Issue fixed by SIDBI (encData).
+4. FINAGG – Inapplicable customer case has been bypassed by Yuvaraj.
+5. Leegality – Bypass completed from FINAGG.
+6. RequestId & TraceId – Should be 35 characters for LoanAgreement and LoanAcceptanceRequest APIs.
+7. LoanApplicantId – Should be 35 characters for all APIs.
+8. Open Questions – Addressed by Vismay (4 questions are still pending; Vismay will discuss with the SIDBI team).
+
+17-02-2026
+1. RequestId & TraceId – Updated to 35 characters for LoanAgreement and LoanAcceptanceRequest APIs – Moved to Production
+2. LoanApplicantId – Updated to 35 characters for all APIs – Moved to Production
+3. OPL API Production Movement – Pending due to dependency on SIDBI
+4. GST Cache Data Handling Feature – Implemented in UAT and moved to Production – Completed
+5. Data Type Issue Fixes – Changes moved to Production – Completed
+6. Bureau Issue – Pending. need to connect with CIBIL team (dependency)
+7. Backend Code Sync with Production – Completed
+8. Frontend Code Sync with Production – Completed
+
+18-02-2026
+1. Sanction flow production unit testing – In progress
+2. Core scheduler setup in production – Completed
+3. Bureau part needs to be completed – Dependency on Bureau team – In progress
+4. Create Loan API response is getting an error due to improper Bureau information
+
+19-02-2026
+1. Meeting with the Bureau team regarding DC ID.
+2. Fixed GST profile payload format mismatch issue (Address, Registration Date, Trade Name).
+3. Fetched CIBIL data from another source and triggered it in SIDBI production.
+4. Updated CIBIL format to align with SIDBI structure.
+5. Processed ITR file in production.
+6. Resolved bank new format issue.
+7. Successfully reached the GenerateOffer API; however, the case was rejected.
+8. legality API validation check - Inprogress.
+
+20-02-2026
+1. Brand data issue on the server – In Progress
+2. GST profile format issue – Completed
+3. Account number saved in the loan document table – Completed
+4. NFS notification issue – In Progress
+
+Weekly report
+1. SIDBI ITC flow UAT - Completed
+2. SIDBI CUG testing - Inprogress
+
+23-02-2026
+1. Timezone change request raiseed with orient team - Complete
+2. Commercial issue fixed in production
+3. Disbursement flow start in UAT - inprogress
+4. Leegality API testing with finagg credential - Inprogress
+
+24-02-2026
+1. Commercial API tested with the updated password – Completed
+2. Leegality API testing – In progress
+3. CreateLoanRequest API comparison for CAM issue – Completed
+
+25-02-2026
+1. Consumer and commercial API tested with updated DC password
+2. Disbursement flow uat testing - Inprogress
+3. Leegality new workflow ID created
+4. GST data not collected in case id 100052 issue
+
+26-02-2026
+1. Consumer and Commercial APIs were tested with the CIBIL team during the call.
+2. TU endpoint confirmation was received from the CIBIL team.
+3. Consumer user ID password was reset by CIBIL.
+4. Waiting for the Commercial DC password.
+5. The GSTR1B2BA null pointer exception has been handled in production.
+
+27-02-2026
+1. Validated the Disbursement Flow API and identified findings in the SME application.  
+2. Member password was locked.  
+
+28-02-2026
+1. The Commercial API was working with a different endpoint.  
+2. Onboarded four cases in the mobile journey.
+3. Commercial new DC id received FI6008DC02_PROD003 - Field@32145788
+
+02-03-2026
+1. Omkar Agency CAM report downloaded with the OPL team.
+2. Onboarding has started for two cases: 100058 and 100059.
+3. Promoter shareholding cache error has been fixed in the frontend for case 100058.
+4. Case 100059 is currently at the GST collection stage and is pending due to customer availability.
+5. Production disbursement URL has been modified and is awaiting confirmation from the OPL team.
+
+03-03-2025
+1. Implemented the bank statement password feature in the production environment.
+   Task: Previously, the bank statement upload page did not take password for PDF files. The password feature has now been implemented to handle secured PDFs.
+2. Case 100059 has been submitted but was rejected. A CAM report request has been raised with the SIDBI team, and we are currently awaiting the CAM report.
+3. Disbursement endpoints have been confirmed with the OPL team and successfully deployed to the production environment.
+4. Case 100058 has incomplete bank statement. We are waiting for complete 12 month bank statement from customer. Currently the case is bank statement upload stage.
+
+05-03-2026
+1. CAM report received from the OPL team. Case 100059 was rejected due to DTO, Business Vintage, and Current Ratio (Time).
+2. Production issue – Multiple Generate Offer API calls – Resolved.
+3. Disbursement API technical error in UAT – Pending from the OPL team. 
+
+06-03-2026
+1. 100060 – The case has been submitted, but we received an error message from OPL. We need confirmation from the OPL side.
+2. Bank Statement Upload – The vendor name, start month, and end month format need to be changed in order to fetch cached data from the central bank.
+3. Disbursement API Testing with OPL Team in UAT – Currently in progress.
+4. Omkar Agency & Sai Agencies – The cases have been retriggered, but we are still receiving an error. Waiting for Nilay’s response.
+
+07-03-2026
+1. Generate Offer API is successful for cases 100051 and 100053.
+2. KYC Fact Sheet has been downloaded for cases 100051 and 100053.
+3. Set Offer API failed for cases 100051 and 100053 – waiting for a response from the OPL API.
+
+09-03-2026
+1. Disbursement API testing - Inprogress (getting error in dibursement API)
+2. ITR status not update automatically issue fixed
+3. 100061 - Case stuck with incomplete bank statement
+
+10-03-2026
+1. 100061- we need confirmation on whether the B2B validation has been removed from the SIDBI production environment.
+2. 100062- I have not received approval to change the validation for removing the maximum age limit of 70 years.
+
+11-03-2026
+1. Age limit validation has been removed from production.
+2. 100063 – Set Offer API is failing. Waiting for response from SIDBI.
+3. Repayment API needs to be developed – waiting for the detailed document from SIDBI.
+4. 100062 – The case has been submitted. Waiting for the CAM report from SIDBI.
+
+12-03-2026
+1. B2B validation has been successfully removed from production.
+2. Case 100061 was submitted and rejected by the OPL API.
+3. Case 100064 was submitted and rejected by the OPL API.
+4. Detailed documentation for the Repayment API is pending from SIDBI.
+
+13-03-2026
+1. View Response (Finagg CM1 CM2) frontend issue - Complete
+2. CAM report generated and shared with Yuvraj
+3. CAM report PDF file download issue - Complete
+4. Loan agreement sample generated and shared with Yuvraj
+5. Rule Calculation shared with vismay, PS, Srini
+
+16-03-2026
+1. Repyament API development in UAT - Complete
+
+17-03-2026
+1. GST batch monitoring in ABCL - Complete
+2. LA document changes (ROI, Interest percentage, Interest amount, Finagg address) - Complete
+
+18-03-2026
+1. Father name manually upload in LA - Complete
+2. ABCL GST Batch monitoring
+3. 100051, 100053 Case loan agreement upload manually and anand signed - Complete
+
+19-03-2026
+1. Status updated un-order issue - Complete
+2. RM Pending list and Post sanction list have been changed in frontend production - Complete
+
+20-03-2026
+1. Lender portal case visibility discussion with Yuvraj
+2. DTO Calculation has been changed in UAT - Complete
+
+23-03-2026
+1. Credit card rule configuration - Inprogress
+
+Pending work
+- Bank processor needs to be change from perfios to finbox
+- KYC FACT issue fixed in UAT
+- Open Question - Dependency Vismay
+- Aadhaar OCR is not working UAT 
+- LMS integration
+- DTO Calculation needs to change
+- MSME Changes
+- Credit card rule needs to configure
+- Change approval limit amount - Wakhtiya
+- Repayment API implementation - Testing pending
+- Scheduled - II Key fact needs to update new version
+- Anchor portal visibility
+- Father name needs to collect
